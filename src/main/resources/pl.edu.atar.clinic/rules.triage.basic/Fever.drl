@@ -6,11 +6,10 @@ import pl.edu.atar.clinic.Patient;
 rule "Fever diagnosed"
     dialect "java"
     salience 100
-
     when
         $p : Patient(temperature > 37.3)
     then
 	    $p.setHealthy(false);
         $p.setDiagnosis("Fever!");
-  	    $p.appendLogger("Rule 'Fever diagnosed' fired!");
+        $p.appendLogger("Rule '" + drools.getRule().getName() + "' fired!");
 end

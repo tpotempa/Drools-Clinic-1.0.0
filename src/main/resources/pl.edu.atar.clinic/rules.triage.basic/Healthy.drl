@@ -6,10 +6,9 @@ import pl.edu.atar.clinic.Patient;
 rule "Presumption of being healthy"
     dialect "java"
     salience 1000
-
     when
         $p : Patient()
     then
 	    $p.setHealthy(true);
-  	    $p.appendLogger("Rule 'Presumption of being healthy' fired!");
+        $p.appendLogger("Rule '" + drools.getRule().getName() + "' fired!");
 end
