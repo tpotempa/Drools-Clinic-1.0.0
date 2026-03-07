@@ -8,7 +8,7 @@
       <objectToString>First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: UNKNOWN
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 </objectToString>
     </org.drools.kiesession.audit.ObjectLogEvent>
     <org.drools.kiesession.audit.ActivationLogEvent>
@@ -18,7 +18,7 @@ Object reference: 33b082c5
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: UNKNOWN
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 </declarations>
       <factHandleIds>1</factHandleIds>
     </org.drools.kiesession.audit.ActivationLogEvent>
@@ -29,7 +29,7 @@ Object reference: 33b082c5
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: UNKNOWN
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 </declarations>
       <factHandleIds>1</factHandleIds>
     </org.drools.kiesession.audit.ActivationLogEvent>
@@ -40,7 +40,7 @@ Object reference: 33b082c5
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: UNKNOWN
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 </declarations>
       <factHandleIds>1</factHandleIds>
     </org.drools.kiesession.audit.ActivationLogEvent>
@@ -51,7 +51,7 @@ Object reference: 33b082c5
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: true
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 
 RULES FIRED WITH THE FOLLOWING EXECUTION ORDER:
 Rule &apos;Presumption of being healthy&apos; fired!
@@ -65,7 +65,7 @@ Rule &apos;Presumption of being healthy&apos; fired!
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: true
 ⮕ Diagnosis: None
-Object reference: 33b082c5
+Object reference: 64c4c01
 
 RULES FIRED WITH THE FOLLOWING EXECUTION ORDER:
 Rule &apos;Presumption of being healthy&apos; fired!
@@ -79,7 +79,7 @@ Rule &apos;Presumption of being healthy&apos; fired!
       <declarations>$p=First &amp; last name &amp; sex: Anna Kowalewska (FEMALE)
 ⮕ Healthy: false
 ⮕ Diagnosis: Fever!
-Object reference: 33b082c5
+Object reference: 64c4c01
 
 RULES FIRED WITH THE FOLLOWING EXECUTION ORDER:
 Rule &apos;Presumption of being healthy&apos; fired!
